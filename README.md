@@ -166,6 +166,7 @@ Based on the analysis, businesses can consider the following actions:
 
 ## 10. Repository Structure
 
+```text
 E_Commerce_Sales_Analysis/
 │
 ├── Dashboard_Screenshot.png
@@ -177,6 +178,7 @@ E_Commerce_Sales_Analysis/
 ├── SQL_Ecommerce_Sales_Analysis.sql
 │
 └── README.md
+```
 
 ## 11. Key Learning Outcomes
 
