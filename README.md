@@ -4,7 +4,7 @@ An end-to-end data analytics project focused on analyzing e-commerce sales, prof
 
 ## 1. Dashboard Preview
 
-![E-Commerce Sales Dashboard](PowerBI_Dashboard/Dashboard_Screenshot)
+![E-Commerce Sales Dashboard](Dashboard_Screenshot)
 
 ## 2. Business Problem & Objective
 
@@ -126,7 +126,7 @@ Developed a single-page interactive dashboard named **Sales Overview**.
 - Total Sales: ₹533,666,024
 - Total Profit: ₹79,708,735
 - Total Orders: 5,000
-- Total Quantity: [15,000]
+- Total Quantity: 15,000
 
 ### Dashboard Visualizations
 
