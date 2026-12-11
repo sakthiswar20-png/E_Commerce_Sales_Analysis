@@ -4,7 +4,7 @@ An end-to-end data analytics project focused on analyzing e-commerce sales, prof
 
 ## 1. Dashboard Preview
 
-![E-Commerce Sales Dashboard](Dashboard_Screenshot)
+![E-Commerce Sales Dashboard](Dashboard_Screenshot.png)
 
 ## 2. Business Problem & Objective
 
