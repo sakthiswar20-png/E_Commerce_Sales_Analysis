@@ -197,6 +197,6 @@ It helped develop practical skills in analyzing business data and presenting ins
 
 ## 13. Author
 
-**[Your Name]**
+**[Sakthiswar M]**
 
 [LinkedIn](https://www.linkedin.com/in/msiswar20/) | [Email](mailto:your-sakthiswar20@gmail.com) | [Portfolio](https://github.com/sakthiswar20-png)
