@@ -78,40 +78,43 @@ Used SQL to perform business analysis, including:
 
 ### Sample SQL Queries
 
-**1. Total Sales and Profit by Category**
+**1. Which sub-categories and products generate the highest revenue.**
 
 ```sql
-SELECT
-    category,
-    SUM(sales) AS total_revenue,
-    SUM(profit) AS total_profit
+SELECT sub_category, 
+       product_name,
+       SUM(sales) AS total_revenue    
 FROM ecommerce_orders
-GROUP BY category
-ORDER BY total_revenue DESC;
+GROUP BY sub_category, product_name 
+ORDER BY total_revenue DESC; 
 ```
 
-**2. Top 10 Products by Sales**
+**2. Who are the top 10 customers based on total purchase value.**
 
 ```sql
-SELECT
-    sub_category,
-    product_name,
-    SUM(sales) AS total_revenue
+SELECT customer_name, SUM(sales) AS total_purchase
 FROM ecommerce_orders
-GROUP BY sub_category, product_name
-ORDER BY total_revenue DESC
+GROUP BY customer_name
+ORDER BY total_purchase DESC
 LIMIT 10;
 ```
 
-**3. Sales and Profit by Region**
+**3. Which product generates the highest revenue within each category.**
 
 ```sql
-SELECT
-    region,
-    SUM(sales) AS total_revenue,
-    SUM(profit) AS total_profit
-FROM ecommerce_orders
-GROUP BY region
+WITH product_details AS (
+			SELECT category, 
+			       product_name, 
+                        sum(sales) AS total_revenue,
+                        ROW_NUMBER() OVER(PARTITION BY category ORDER BY SUM(sales) DESC) AS rn
+			FROM ecommerce_orders
+			GROUP BY category, product_name
+)			
+SELECT category,
+       product_name,
+	   total_revenue
+FROM product_details
+WHERE rn = 1
 ORDER BY total_revenue DESC;
 ```
 
