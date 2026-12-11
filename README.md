@@ -166,17 +166,17 @@ Based on the analysis, businesses can consider the following actions:
 
 ## 10. Repository Structure
 
-```text
 E_Commerce_Sales_Analysis/
 │
-├── SQL_Analysis.sql
+├── Dashboard_Screenshot.png
 │
-├── PowerBI_Dashboard/
-│   ├── E-Commerce_Sales_Dashboard.pbix
-│   └── Dashboard_Screenshot.png
+├── E-Commerce_Sales_Dashboard.pbix
+│
+├── E-commerce_Sales_dataset.csv
+│
+├── SQL_Ecommerce_Sales_Analysis.sql
 │
 └── README.md
-```
 
 ## 11. Key Learning Outcomes
 
