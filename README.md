@@ -199,4 +199,4 @@ It helped develop practical skills in analyzing business data and presenting ins
 
 **Sakthiswar M**
 
-[LinkedIn](https://www.linkedin.com/in/msiswar20/) | [Email](sakthiswar20@gmail.com) | [Portfolio](https://github.com/sakthiswar20-png)
+[LinkedIn](https://www.linkedin.com/in/msiswar20/) | [Email](mailto:sakthiswar20@gmail.com) | [Portfolio](https://github.com/sakthiswar20-png)
