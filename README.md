@@ -126,7 +126,7 @@ Developed a single-page interactive dashboard named **Sales Overview**.
 - Total Sales: ₹533,666,024
 - Total Profit: ₹79,708,735
 - Total Orders: 5,000
-- Total Quantity: [Add your exact result]
+- Total Quantity: [15,000]
 
 ### Dashboard Visualizations
 
