@@ -4,7 +4,7 @@ An end-to-end data analytics project focused on analyzing e-commerce sales, prof
 
 ## 1. Dashboard Preview
 
-![E-Commerce Sales Dashboard](PowerBI_Dashboard/Dashboard_Screenshot.png)
+![E-Commerce Sales Dashboard](PowerBI_Dashboard/Dashboard_Screenshot)
 
 ## 2. Business Problem & Objective
 
