@@ -199,4 +199,4 @@ It helped develop practical skills in analyzing business data and presenting ins
 
 **[Your Name]**
 
-[LinkedIn](https://linkedin.com/in/your-profile) | [Email](mailto:your-email@example.com) | [Portfolio](https://your-portfolio.com)
+[LinkedIn](https://www.linkedin.com/in/msiswar20/) | [Email](mailto:your-email@example.com) | [Portfolio](https://your-portfolio.com)
