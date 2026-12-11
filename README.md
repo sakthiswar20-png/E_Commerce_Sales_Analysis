@@ -115,7 +115,7 @@ GROUP BY region
 ORDER BY total_revenue DESC;
 ```
 
-**Complete SQL Analysis:** [View SQL Analysis](SQL_Analysis.sql)
+**Complete SQL Analysis:** [View SQL Analysis](SQL_Ecommerce_Sales_Analysis.sql)
 
 ## 7. Power BI Dashboard
 
