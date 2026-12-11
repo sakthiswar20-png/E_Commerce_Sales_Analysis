@@ -126,8 +126,8 @@ Developed a single-page interactive dashboard named **Sales Overview**.
 
 ### Key Performance Indicators
 
-- Total Sales: ₹533,666,024
-- Total Profit: ₹79,708,735
+- Total Sales: ₹53,36,66,024
+- Total Profit: ₹7,97,08,735
 - Total Orders: 5,000
 - Total Quantity: 15,000
 
